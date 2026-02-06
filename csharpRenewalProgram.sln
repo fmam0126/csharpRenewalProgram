@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "csharpproject", "csharpproject", "{983C9E70-5136-134B-0961-023B97CE5536}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "renewalProgram", "csharpproject\renewalProgram\renewalProgram.csproj", "{B405C6CF-1683-3835-3E67-8ACF2D3A02D3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B405C6CF-1683-3835-3E67-8ACF2D3A02D3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B405C6CF-1683-3835-3E67-8ACF2D3A02D3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B405C6CF-1683-3835-3E67-8ACF2D3A02D3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B405C6CF-1683-3835-3E67-8ACF2D3A02D3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{B405C6CF-1683-3835-3E67-8ACF2D3A02D3} = {983C9E70-5136-134B-0961-023B97CE5536}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {42E953B9-F1B2-4118-A3DC-B7DF2C427D23}
+	EndGlobalSection
+EndGlobal
